@@ -1,6 +1,6 @@
 # AlexRojas26
 Hi there, I'm Alex
 <!-- QUOTE_START -->
-> "We Make War That We May Live In Peace." — *Aristotle*
+> "Do Not Be Embarrassed By Your Failures, Learn From Them And Start Again." — *Richard Branson*
 <!-- QUOTE_END -->
 
