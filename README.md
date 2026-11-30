@@ -1,6 +1,6 @@
 # AlexRojas26
 Hi there, I'm Alex
 <!-- QUOTE_START -->
-> "Do Not Be Embarrassed By Your Failures, Learn From Them And Start Again." — *Richard Branson*
+> "You Have Enemies? Good. That Means You'Ve Stood Up For Something, Sometime In Your Life." — *Winston Churchill*
 <!-- QUOTE_END -->
 
