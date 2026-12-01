@@ -1,6 +1,6 @@
 # AlexRojas26
 Hi there, I'm Alex
 <!-- QUOTE_START -->
-> "You Have Enemies? Good. That Means You'Ve Stood Up For Something, Sometime In Your Life." — *Winston Churchill*
+> "The Service you do for others is the rent you pay for your room here on Earth." — *Muhammad Ali*
 <!-- QUOTE_END -->
 
