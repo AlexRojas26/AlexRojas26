@@ -1,6 +1,6 @@
 # AlexRojas26
 Hi there, I'm Alex
 <!-- QUOTE_START -->
-> "All Great Achievements Require Time." — *Maya Angelou*
+> "You Know You Are On The Road To Success If You Would Do Your Job, And Not Be Paid For It." — *Oprah Winfrey*
 <!-- QUOTE_END -->
 
