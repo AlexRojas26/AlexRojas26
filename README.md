@@ -1,6 +1,6 @@
 # AlexRojas26
 Hi there, I'm Alex
 <!-- QUOTE_START -->
-> "Religions have different names, and they all contain truth, expressed in different ways forms and times." — *Muhammad Ali*
+> "If That'S There, I Believe That Technology Will Probably Step Up To Their Part Of It." — *Neil Armstrong*
 <!-- QUOTE_END -->
 
