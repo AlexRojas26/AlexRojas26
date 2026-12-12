@@ -1,6 +1,6 @@
 # AlexRojas26
 Hi there, I'm Alex
 <!-- QUOTE_START -->
-> "O man you are busy working for the world, and the world is busy trying to turn you out." — *Abu Bakr (R.A)*
+> "We Make A Living By What We Get, But We Make A Life By What We Give." — *Winston Churchill*
 <!-- QUOTE_END -->
 
