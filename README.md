@@ -1,6 +1,6 @@
 # AlexRojas26
 Hi there, I'm Alex
 <!-- QUOTE_START -->
-> "We Make A Living By What We Get, But We Make A Life By What We Give." — *Winston Churchill*
+> "He who is not courageous enough to take risks will accomplish nothing in life." — *Muhammad Ali*
 <!-- QUOTE_END -->
 
