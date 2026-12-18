@@ -1,6 +1,6 @@
 # AlexRojas26
 Hi there, I'm Alex
 <!-- QUOTE_START -->
-> "Ability Will Never Catch Up With The Demand For It." — *Confucius*
+> "As To The Mental Essence, We Find It In Infants Devoid Of Every Mental Form." — *Avicenna*
 <!-- QUOTE_END -->
 
