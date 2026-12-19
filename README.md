@@ -1,6 +1,6 @@
 # AlexRojas26
 Hi there, I'm Alex
 <!-- QUOTE_START -->
-> "As To The Mental Essence, We Find It In Infants Devoid Of Every Mental Form." — *Avicenna*
+> "I am not this hair. I am not this skin. I am the soul that lives within." — *Rumi*
 <!-- QUOTE_END -->
 
