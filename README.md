@@ -1,6 +1,6 @@
 # AlexRojas26
 Hi there, I'm Alex
 <!-- QUOTE_START -->
-> "If an ignorant person is attracted by the things of the world, that is bad. But if a learned person is thus attracted, it is worse." — *Abu Bakr (R.A)*
+> "Safety lies in silence. It is easier to rectify what you miss by silence, than to secure what you lose by speaking." — *Ali ibn Abi Talib (R.A)*
 <!-- QUOTE_END -->
 
