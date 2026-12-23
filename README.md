@@ -1,6 +1,6 @@
 # AlexRojas26
 Hi there, I'm Alex
 <!-- QUOTE_START -->
-> "Safety lies in silence. It is easier to rectify what you miss by silence, than to secure what you lose by speaking." — *Ali ibn Abi Talib (R.A)*
+> "Perfecting one's intellect causes one to speak less, and those words spoken will be adorned with wisdom." — *Ali ibn Abi Talib (R.A)*
 <!-- QUOTE_END -->
 
