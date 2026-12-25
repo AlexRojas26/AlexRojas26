@@ -1,6 +1,6 @@
 # AlexRojas26
 Hi there, I'm Alex
 <!-- QUOTE_START -->
-> "We must think and act like a nation of a billion people and not like that of a million people. Dream, dream, dream!" — *Abdul Kalam*
+> "A Good Head And A Good Heart Are Always A Formidable Combination." — *Nelson Mandela*
 <!-- QUOTE_END -->
 
