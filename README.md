@@ -1,6 +1,6 @@
 # AlexRojas26
 Hi there, I'm Alex
 <!-- QUOTE_START -->
-> "All Truth Is Simple... Is That Not Doubly A Lie?" — *Friedrich Nietzsche*
+> "Nothing In Life Is To Be Feared, It Is Only To Be Understood. Now Is The Time To Understand More, So That We May Fear Less." — *Marie Curie*
 <!-- QUOTE_END -->
 
