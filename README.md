@@ -1,6 +1,6 @@
 # AlexRojas26
 Hi there, I'm Alex
 <!-- QUOTE_START -->
-> "God will not place a burden on a man's shoulders knowing that he cannot carry it." — *Muhammad Ali*
+> "Never, Never And Never Again Shall It Be That This Beautiful Land Will Again Experience The Oppression Of One By Another." — *Nelson Mandela*
 <!-- QUOTE_END -->
 
