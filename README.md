@@ -1,6 +1,6 @@
 # AlexRojas26
 Hi there, I'm Alex
 <!-- QUOTE_START -->
-> "Never, Never And Never Again Shall It Be That This Beautiful Land Will Again Experience The Oppression Of One By Another." — *Nelson Mandela*
+> "I Want You To Be Concerned About Your Next Door Neighbor. Do You Know Your Next Door Neighbor?" — *Mother Teresa*
 <!-- QUOTE_END -->
 
